@@ -1,0 +1,12 @@
+# Never commit data, outputs or local configuration
+src/config.py
+data_raw/
+bases/
+outputs/
+*.pkl
+*.csv
+*.xlsx
+*.xls
+*.XLS
+__pycache__/
+.DS_Store

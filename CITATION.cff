@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "AKI-HF integrated clinical dataset: construction pipeline"
+authors:
+  - family-names: Feitosa
+    given-names: Gustavo Freitas
+    affiliation: "Universidade SENAI CIMATEC"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/GustavoFeitosa/aki-hf-dataset-pipeline"
