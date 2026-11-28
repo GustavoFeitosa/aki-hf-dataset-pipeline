@@ -6,5 +6,7 @@ authors:
     given-names: Gustavo Freitas
     affiliation: "Universidade SENAI CIMATEC"
 version: 1.0.0
+doi: 10.5281/zenodo.24613933
+date-released: 2026-11-27
 license: MIT
 repository-code: "https://github.com/GustavoFeitosa/aki-hf-dataset-pipeline"

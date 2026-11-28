@@ -1,5 +1,7 @@
 # AKI-HF integrated clinical dataset: construction pipeline
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24613933.svg)](https://doi.org/10.5281/zenodo.24613933)
+
 Code used to build, quality-check and de-identify the integrated tabular dataset described in:
 
 > Feitosa GF, Schettini FAM, Ritt LEF, Sperandio Nascimento EG. *An integrated clinical dataset of hospitalizations for heart failure for acute kidney injury research* (submitted to Health and Technology).
@@ -79,4 +81,6 @@ Code released under the MIT License (see `LICENSE`).
 
 ## Citation
 
-If you use this code, please cite the article above and the archived release (Zenodo DOI to be added).
+If you use this code, please cite the article above and the archived release:
+
+> Feitosa GF. *AKI-HF integrated clinical dataset: construction pipeline* (v1.0.0). Zenodo; 2026. https://doi.org/10.5281/zenodo.24613933
